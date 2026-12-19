@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" role="img" aria-labelledby="ja-t">
+<title id="ja-t">About Jinil Tailor — Education, Focus, Builds, and Goal</title>
+<defs>
+  <linearGradient id="ja-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#050812"/>
+    <stop offset="52%" stop-color="#0A1124"/>
+    <stop offset="100%" stop-color="#111B33"/>
+  </linearGradient>
+  <linearGradient id="ja-acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00E5FF"/>
+    <stop offset="50%" stop-color="#3B82F6"/>
+    <stop offset="100%" stop-color="#A855F7"/>
+  </linearGradient>
+  <linearGradient id="ja-acc-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#00E5FF"/>
+    <stop offset="100%" stop-color="#A855F7"/>
+  </linearGradient>
+  <linearGradient id="ja-word" x1="0" y1="0" x2="1" y2="0.15">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="58%" stop-color="#E2F7FF"/>
+    <stop offset="100%" stop-color="#C4B5FD"/>
+  </linearGradient>
+  <linearGradient id="ja-glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.065"/>
+    <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+    <stop offset="100%" stop-color="#050812" stop-opacity="0.18"/>
+  </linearGradient>
+  <linearGradient id="ja-border" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.38"/>
+    <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#A855F7" stop-opacity="0.38"/>
+  </linearGradient>
+  <radialGradient id="ja-gv" cx="88%" cy="10%" r="58%">
+    <stop offset="0%" stop-color="#A855F7" stop-opacity="0.30"/>
+    <stop offset="55%" stop-color="#A855F7" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ja-gc" cx="8%" cy="94%" r="52%">
+    <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+    <stop offset="55%" stop-color="#00E5FF" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ja-gb" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="ja-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+    <path d="M44 0H0V44" fill="none" stroke="#3B82F6" stroke-opacity="0.075" stroke-width="1"/>
+  </pattern>
+  
+  <filter id="ja-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="ja-softglow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="6"/>
+  </filter>
+  <filter id="ja-bar-glow" x="-15%" y="-300%" width="130%" height="700%">
+    <feGaussianBlur stdDeviation="4.5"/>
+  </filter>
+  <clipPath id="ja-clip">
+    <rect width="1200" height="100%" rx="20"/>
+  </clipPath>
+</defs>
+<rect width="1200" height="356" rx="20" fill="url(#ja-bg)"/>
+  <rect width="1200" height="356" rx="20" fill="url(#ja-gv)"/>
+  <rect width="1200" height="356" rx="20" fill="url(#ja-gc)"/>
+  <rect width="1200" height="356" rx="20" fill="url(#ja-gb)"/>
+  <rect width="1200" height="356" rx="20" fill="url(#ja-grid)"/>
+  
+  <rect x="0.75" y="0.75" width="1198.5" height="354.5" rx="20" fill="none" stroke="url(#ja-border)" stroke-width="1.2"/>
+  <line x1="120" y1="0.75" x2="1080" y2="0.75" stroke="url(#ja-acc)" stroke-opacity="0.55" stroke-width="1.5"/>
+<g fill="none" stroke="#A855F7" stroke-opacity="0.42" stroke-width="1.5" stroke-linecap="square"><path d="M12 28 V12 H28"/><path d="M1172 12 H1188 V28"/><path d="M12 328 V344 H28"/><path d="M1172 344 H1188 V328"/></g>
+
+<!-- Section Header -->
+<text x="36" y="30" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" font-weight="700" letter-spacing="2.4" fill="#00E5FF">// 01</text>
+<text x="86" y="30" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Developer Profile</text>
+<text x="1164" y="30" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#64748B">VADODARA, INDIA</text>
+
+<!-- IDE Code Window -->
+<rect x="36" y="48" width="636" height="274" rx="14" fill="#0B1326" fill-opacity="0.88" stroke="url(#ja-border)" stroke-width="1.2"/>
+<path d="M50 48 H658 A14 14 0 0 1 672 62 V84 H36 V62 A14 14 0 0 1 50 48 Z" fill="#FFFFFF" fill-opacity="0.035"/>
+<line x1="36" y1="84" x2="672" y2="84" stroke="#C4B5FD" stroke-opacity="0.14"/>
+<circle cx="55" cy="66" r="4.5" fill="#FF5F56"/>
+<circle cx="70" cy="66" r="4.5" fill="#FFBD2E"/>
+<circle cx="85" cy="66" r="4.5" fill="#27C93F"/>
+<rect x="110" y="55" width="132" height="29" rx="7" fill="#050812" fill-opacity="0.65"/>
+<line x1="110" y1="55" x2="242" y2="55" stroke="#00E5FF" stroke-width="1.8"/>
+<text x="176" y="73" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#F8FAFC">about_jinil.py</text>
+<text x="656" y="70" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="10.5" fill="#64748B">UTF-8 · Python 3</text>
+
+<text x="60" y="109.0" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">01</text><text x="76" y="109.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve"><tspan fill="#A855F7">class</tspan> <tspan fill="#00E5FF" font-weight="700">JinilTailor</tspan><tspan fill="#94A3B8">:</tspan></text><text x="60" y="130.5" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">02</text><text x="76" y="130.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">handle</tspan>   <tspan fill="#00E5FF">=</tspan> <tspan fill="#10F5A0">"CodeWithJinil"</tspan></text><text x="60" y="152.0" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">03</text><text x="76" y="152.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">brand</tspan>    <tspan fill="#00E5FF">=</tspan> <tspan fill="#10F5A0">"JINIL.TECH"</tspan></text><text x="60" y="173.5" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">04</text><text x="76" y="173.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">degree</tspan>   <tspan fill="#00E5FF">=</tspan> <tspan fill="#10F5A0">"BCA in Artificial Intelligence"</tspan></text><text x="60" y="195.0" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">05</text><text x="76" y="195.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">campus</tspan>   <tspan fill="#00E5FF">=</tspan> <tspan fill="#10F5A0">"Parul University, Vadodara"</tspan></text><text x="60" y="216.5" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">06</text><text x="76" y="216.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">batch</tspan>    <tspan fill="#00E5FF">=</tspan> <tspan fill="#10F5A0">"2022–2025"</tspan>  <tspan fill="#7C8DA8"># CGPA 7.49 / 10</tspan></text><text x="60" y="238.0" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">07</text><text x="76" y="238.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">focus</tspan>    <tspan fill="#00E5FF">=</tspan> <tspan fill="#94A3B8">[</tspan><tspan fill="#C4B5FD">"Practical AI/ML"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C4B5FD">"Python Backends"</tspan><tspan fill="#94A3B8">]</tspan></text><text x="60" y="259.5" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">08</text><text x="76" y="259.5" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">builds</tspan>   <tspan fill="#00E5FF">=</tspan> <tspan fill="#94A3B8">[</tspan><tspan fill="#C4B5FD">"Web Apps"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C4B5FD">"Android"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C4B5FD">"AI APIs"</tspan><tspan fill="#94A3B8">]</tspan></text><text x="60" y="281.0" text-anchor="end" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11.5" fill="#475569">09</text><text x="76" y="281.0" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12.5" xml:space="preserve">    <tspan fill="#F8FAFC">goal</tspan>     <tspan fill="#00E5FF">=</tspan> <tspan fill="#10F5A0">"Ship real-world AI-powered apps"</tspan></text>
+
+<!-- Blinking cursor at bottom of code -->
+<text x="76" y="308" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="11" fill="#64748B">&gt;_ <tspan fill="#10F5A0">ready</tspan> <tspan fill="#94A3B8">to build something intelligent</tspan></text>
+<rect x="330" y="298" width="7" height="12" rx="1" fill="#00E5FF">
+  <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite"/>
+</rect>
+
+<!-- Right Bento Cards -->
+
+  <rect x="696" y="48" width="468" height="61" rx="12" fill="#0B1326" fill-opacity="0.72" stroke="#C4B5FD" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="696" y="48" width="468" height="61" rx="12" fill="url(#ja-glass)"/>
+  <rect x="696" y="62" width="3.5" height="33" rx="1.75" fill="#00E5FF"/>
+  <rect x="712" y="61" width="35" height="35" rx="9" fill="#00E5FF" fill-opacity="0.11" stroke="#00E5FF" stroke-opacity="0.38" stroke-width="1"/>
+  <g transform="translate(717.5,66.5) scale(1)"><path d="M12 4L2 9l10 5 10-5-10-5zM5 11.2V16c0 1.7 3.1 3 7 3s7-1.3 7-3v-4.8" fill="none" stroke="#00E5FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="760" y="69" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#00E5FF">EDUCATION</text>
+  <text x="760" y="86" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">BCA in Artificial Intelligence</text>
+  <text x="760" y="101" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#94A3B8">Parul University, Vadodara  ·  2022–2025  ·  CGPA 7.49/10</text>
+  <rect x="696" y="119" width="468" height="61" rx="12" fill="#0B1326" fill-opacity="0.72" stroke="#C4B5FD" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="696" y="119" width="468" height="61" rx="12" fill="url(#ja-glass)"/>
+  <rect x="696" y="133" width="3.5" height="33" rx="1.75" fill="#3B82F6"/>
+  <rect x="712" y="132" width="35" height="35" rx="9" fill="#3B82F6" fill-opacity="0.11" stroke="#3B82F6" stroke-opacity="0.38" stroke-width="1"/>
+  <g transform="translate(717.5,137.5) scale(1)"><rect x="7" y="7" width="10" height="10" rx="2" fill="none" stroke="#3B82F6" stroke-width="1.8"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2 2M16 16l2 2M18 6l-2 2M8 16l-2 2" stroke="#3B82F6" stroke-width="1.6" stroke-linecap="round"/></g>
+  <text x="760" y="140" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#3B82F6">FOCUS</text>
+  <text x="760" y="157" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Practical AI &amp; Machine Learning</text>
+  <text x="760" y="172" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#94A3B8">Python backends that turn intelligent models into usable tools</text>
+  <rect x="696" y="190" width="468" height="61" rx="12" fill="#0B1326" fill-opacity="0.72" stroke="#C4B5FD" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="696" y="190" width="468" height="61" rx="12" fill="url(#ja-glass)"/>
+  <rect x="696" y="204" width="3.5" height="33" rx="1.75" fill="#A855F7"/>
+  <rect x="712" y="203" width="35" height="35" rx="9" fill="#A855F7" fill-opacity="0.11" stroke="#A855F7" stroke-opacity="0.38" stroke-width="1"/>
+  <g transform="translate(717.5,208.5) scale(1)"><path d="M12 3L3 8l9 5 9-5-9-5zM3 13l9 5 9-5M3 17.5l9 4 9-4" fill="none" stroke="#A855F7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="760" y="211" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#A855F7">BUILDS</text>
+  <text x="760" y="228" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Full-Stack Web &amp; Android Apps</text>
+  <text x="760" y="243" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#94A3B8">Including Gemini &amp; OpenAI API integrations and REST backends</text>
+  <rect x="696" y="261" width="468" height="61" rx="12" fill="#0B1326" fill-opacity="0.72" stroke="#C4B5FD" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="696" y="261" width="468" height="61" rx="12" fill="url(#ja-glass)"/>
+  <rect x="696" y="275" width="3.5" height="33" rx="1.75" fill="#10F5A0"/>
+  <rect x="712" y="274" width="35" height="35" rx="9" fill="#10F5A0" fill-opacity="0.11" stroke="#10F5A0" stroke-opacity="0.38" stroke-width="1"/>
+  <g transform="translate(717.5,279.5) scale(1)"><circle cx="12" cy="12" r="8" fill="none" stroke="#10F5A0" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="#10F5A0" stroke-width="1.6"/><circle cx="12" cy="12" r="1.4" fill="#10F5A0"/></g>
+  <text x="760" y="282" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="9.5" font-weight="700" letter-spacing="1.6" fill="#10F5A0">GOAL</text>
+  <text x="760" y="299" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Professional AI/ML Engineer</text>
+  <text x="760" y="314" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="11.5" fill="#94A3B8">Shipping reliable, real-world AI-powered software solutions</text>
+</svg>

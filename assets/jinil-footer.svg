@@ -1,32 +1,89 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-labelledby="jf-t">
-<title id="jf-t">JINIL.TECH. Building ideas into intelligent solutions.</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 192" width="1200" height="192" role="img" aria-labelledby="jf-t">
+<title id="jf-t">JINIL.TECH — Building ideas into intelligent solutions.</title>
 <defs>
-<linearGradient id="jf-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0A0F1D"/><stop offset=".55" stop-color="#10182B"/><stop offset="1" stop-color="#172238"/></linearGradient>
-<linearGradient id="jf-acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00E5FF"/><stop offset=".5" stop-color="#398BFF"/><stop offset="1" stop-color="#9B5CFF"/></linearGradient>
-<radialGradient id="jf-gv" cx=".85" cy=".1" r=".6"><stop offset="0" stop-color="#9B5CFF" stop-opacity=".28"/><stop offset="1" stop-color="#9B5CFF" stop-opacity="0"/></radialGradient>
-<radialGradient id="jf-gc" cx=".1" cy=".95" r=".55"><stop offset="0" stop-color="#00E5FF" stop-opacity=".16"/><stop offset="1" stop-color="#00E5FF" stop-opacity="0"/></radialGradient>
-<pattern id="jf-grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#398BFF" stroke-opacity=".09" stroke-width="1"/></pattern>
-<filter id="jf-glow" x="-20%" y="-300%" width="140%" height="700%"><feGaussianBlur stdDeviation="4"/></filter>
+  <linearGradient id="jf-bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#050812"/>
+    <stop offset="52%" stop-color="#0A1124"/>
+    <stop offset="100%" stop-color="#111B33"/>
+  </linearGradient>
+  <linearGradient id="jf-acc" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#00E5FF"/>
+    <stop offset="50%" stop-color="#3B82F6"/>
+    <stop offset="100%" stop-color="#A855F7"/>
+  </linearGradient>
+  <linearGradient id="jf-acc-v" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#00E5FF"/>
+    <stop offset="100%" stop-color="#A855F7"/>
+  </linearGradient>
+  <linearGradient id="jf-word" x1="0" y1="0" x2="1" y2="0.15">
+    <stop offset="0%" stop-color="#FFFFFF"/>
+    <stop offset="58%" stop-color="#E2F7FF"/>
+    <stop offset="100%" stop-color="#C4B5FD"/>
+  </linearGradient>
+  <linearGradient id="jf-glass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.065"/>
+    <stop offset="35%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+    <stop offset="100%" stop-color="#050812" stop-opacity="0.18"/>
+  </linearGradient>
+  <linearGradient id="jf-border" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.38"/>
+    <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.18"/>
+    <stop offset="100%" stop-color="#A855F7" stop-opacity="0.38"/>
+  </linearGradient>
+  <radialGradient id="jf-gv" cx="88%" cy="10%" r="58%">
+    <stop offset="0%" stop-color="#A855F7" stop-opacity="0.30"/>
+    <stop offset="55%" stop-color="#A855F7" stop-opacity="0.06"/>
+    <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="jf-gc" cx="8%" cy="94%" r="52%">
+    <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.22"/>
+    <stop offset="55%" stop-color="#00E5FF" stop-opacity="0.04"/>
+    <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="jf-gb" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="jf-grid" width="44" height="44" patternUnits="userSpaceOnUse">
+    <path d="M44 0H0V44" fill="none" stroke="#3B82F6" stroke-opacity="0.075" stroke-width="1"/>
+  </pattern>
+  <pattern id="jf-dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="0.85" fill="#3B82F6" fill-opacity="0.16"/></pattern>
+  <filter id="jf-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3.5" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="jf-softglow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="6"/>
+  </filter>
+  <filter id="jf-bar-glow" x="-15%" y="-300%" width="130%" height="700%">
+    <feGaussianBlur stdDeviation="4.5"/>
+  </filter>
+  <clipPath id="jf-clip">
+    <rect width="1200" height="100%" rx="20"/>
+  </clipPath>
 </defs>
-<rect width="1200" height="170" rx="18" fill="url(#jf-bg)"/><rect width="1200" height="170" rx="18" fill="url(#jf-gv)"/><rect width="1200" height="170" rx="18" fill="url(#jf-grid)"/>
-<rect x=".5" y=".5" width="1199" height="169" rx="18" fill="none" stroke="#C4B5FD" stroke-opacity=".18"/>
-<path d="M60 112.0 L140 129.2 L220 133.4 L300 121.4 L380 102.3 L460 90.5 L540 95.0 L620 112.4 L700 129.5 L780 133.3 L860 121.1 L940 101.9 L1020 90.4 L1100 95.2 L1180 112.7" fill="none" stroke="#398BFF" stroke-opacity=".3" stroke-width="1.5"/>
-<path d="M60 112.0 L140 129.2 L220 133.4 L300 121.4 L380 102.3 L460 90.5 L540 95.0 L620 112.4 L700 129.5 L780 133.3 L860 121.1 L940 101.9 L1020 90.4 L1100 95.2 L1180 112.7" fill="none" stroke="url(#jf-acc)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="70 1100"><animate attributeName="stroke-dashoffset" values="0;-1170" dur="7s" repeatCount="indefinite"/></path>
-<circle cx="60" cy="112.0" r="4" fill="#00E5FF" fill-opacity=".8"/>
-<circle cx="140" cy="129.2" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="220" cy="133.4" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="300" cy="121.4" r="4" fill="#00E5FF" fill-opacity=".8"/>
-<circle cx="380" cy="102.3" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="460" cy="90.5" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="540" cy="95.0" r="4" fill="#00E5FF" fill-opacity=".8"/>
-<circle cx="620" cy="112.4" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="700" cy="129.5" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="780" cy="133.3" r="4" fill="#00E5FF" fill-opacity=".8"/>
-<circle cx="860" cy="121.1" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="940" cy="101.9" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="1020" cy="90.4" r="4" fill="#00E5FF" fill-opacity=".8"/>
-<circle cx="1100" cy="95.2" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<circle cx="1180" cy="112.7" r="3" fill="#C4B5FD" fill-opacity=".8"/>
-<text x="600" y="58" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="600" fill="#F5F7FF">Building ideas into intelligent solutions.</text>
-<text x="600" y="86" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',monospace" font-size="13" letter-spacing="4" fill="#00E5FF">JINIL.TECH</text>
+<rect width="1200" height="192" rx="20" fill="url(#jf-bg)"/>
+  <rect width="1200" height="192" rx="20" fill="url(#jf-gv)"/>
+  <rect width="1200" height="192" rx="20" fill="url(#jf-gc)"/>
+  <rect width="1200" height="192" rx="20" fill="url(#jf-gb)"/>
+  <rect width="1200" height="192" rx="20" fill="url(#jf-grid)"/>
+  <rect width="1200" height="192" rx="20" fill="url(#jf-dots)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="190.5" rx="20" fill="none" stroke="url(#jf-border)" stroke-width="1.2"/>
+  <line x1="120" y1="0.75" x2="1080" y2="0.75" stroke="url(#jf-acc)" stroke-opacity="0.55" stroke-width="1.5"/>
+<g fill="none" stroke="#00E5FF" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="square"><path d="M12 28 V12 H28"/><path d="M1172 12 H1188 V28"/><path d="M12 164 V180 H28"/><path d="M1172 180 H1188 V164"/></g>
+
+<!-- Dual harmonic waves -->
+<path d="M40 147.0 L80 148.0 L120 146.1 L160 141.8 L200 136.0 L240 129.8 L280 124.4 L320 121.0 L360 120.0 L400 121.9 L440 126.2 L480 132.0 L520 138.2 L560 143.6 L600 147.0 L640 148.0 L680 146.1 L720 141.8 L760 136.0 L800 129.8 L840 124.4 L880 121.0 L920 120.0 L960 121.9 L1000 126.2 L1040 132.0 L1080 138.2 L1120 143.6 L1160 147.0" fill="none" stroke="#A855F7" stroke-opacity="0.24" stroke-width="1.5" stroke-dasharray="4 6"/>
+<path d="M40 128.0 L80 136.7 L120 143.6 L160 147.5 L200 147.5 L240 143.6 L280 136.7 L320 128.0 L360 119.3 L400 112.4 L440 108.5 L480 108.5 L520 112.4 L560 119.3 L600 128.0 L640 136.7 L680 143.6 L720 147.5 L760 147.5 L800 143.6 L840 136.7 L880 128.0 L920 119.3 L960 112.4 L1000 108.5 L1040 108.5 L1080 112.4 L1120 119.3 L1160 128.0" fill="none" stroke="#3B82F6" stroke-opacity="0.34" stroke-width="1.8"/>
+<path d="M40 128.0 L80 136.7 L120 143.6 L160 147.5 L200 147.5 L240 143.6 L280 136.7 L320 128.0 L360 119.3 L400 112.4 L440 108.5 L480 108.5 L520 112.4 L560 119.3 L600 128.0 L640 136.7 L680 143.6 L720 147.5 L760 147.5 L800 143.6 L840 136.7 L880 128.0 L920 119.3 L960 112.4 L1000 108.5 L1040 108.5 L1080 112.4 L1120 119.3 L1160 128.0" fill="none" stroke="url(#jf-acc)" stroke-width="3" stroke-linecap="round" stroke-dasharray="90 1120" filter="url(#jf-glow)">
+  <animate attributeName="stroke-dashoffset" values="90;-1120" dur="5.8s" repeatCount="indefinite"/>
+</path>
+<g><circle cx="40" cy="128.0" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/><circle cx="120" cy="143.6" r="2.6" fill="#050812" stroke="#C4B5FD" stroke-width="1.5"/><circle cx="200" cy="147.5" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/><circle cx="280" cy="136.7" r="2.6" fill="#050812" stroke="#C4B5FD" stroke-width="1.5"/><circle cx="360" cy="119.3" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/><circle cx="440" cy="108.5" r="2.6" fill="#050812" stroke="#C4B5FD" stroke-width="1.5"/><circle cx="520" cy="112.4" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/><circle cx="600" cy="128.0" r="2.6" fill="#050812" stroke="#C4B5FD" stroke-width="1.5"/><circle cx="680" cy="143.6" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/><circle cx="760" cy="147.5" r="2.6" fill="#050812" stroke="#C4B5FD" stroke-width="1.5"/><circle cx="840" cy="136.7" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/><circle cx="920" cy="119.3" r="2.6" fill="#050812" stroke="#C4B5FD" stroke-width="1.5"/><circle cx="1000" cy="108.5" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/><circle cx="1080" cy="112.4" r="2.6" fill="#050812" stroke="#C4B5FD" stroke-width="1.5"/><circle cx="1160" cy="128.0" r="3.8" fill="#050812" stroke="#00E5FF" stroke-width="1.5"/></g>
+
+<!-- Text -->
+<text x="600" y="60" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="700" fill="url(#jf-word)">Building ideas into intelligent solutions.</text>
+<text x="600" y="88" text-anchor="middle" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="12" font-weight="600" letter-spacing="3.5" fill="#00E5FF">JINIL.TECH  ·  CODE · LEARN · BUILD · SHIP</text>
+
+<!-- Bottom bar -->
+<line x1="260" y1="191" x2="940" y2="191" stroke="url(#jf-acc)" stroke-width="2" stroke-opacity="0.65"/>
 </svg>
